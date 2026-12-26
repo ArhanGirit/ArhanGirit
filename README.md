@@ -1,4 +1,2 @@
 # ArhanGirit
-
-
-I am Hasan Arhan Girit, a game designer and developer; mostly working with C# for Unity.
+Game Designer bridging gameplay systems, product thinking, and AI-assisted workflows. Building in Unity & C#.
